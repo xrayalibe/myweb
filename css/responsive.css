@@ -1,0 +1,286 @@
+/* Header */
+
+@media screen and (max-width: 915px) {
+    #header #moon {
+        left: 40%;
+        bottom: 40px;
+    }
+
+}
+
+@media screen and (max-width: 775px) {
+    #header #moon {
+        left: 38%;
+        bottom: 30px;
+    }
+
+}
+
+@media screen and (max-width: 675px) {
+    #header #moon {
+        left: 35%;
+        bottom: 23px;
+    }
+
+}
+
+@media screen and (max-width: 610px) {
+    #header {
+        height: 90vh;
+    }
+}
+
+
+@media screen and (max-width: 560px) {
+    #header #moon {
+        bottom: 10px;
+    }
+
+
+}
+
+
+@media screen and (max-width: 560px) {
+    #header #moon {
+        left: 33%;
+        bottom: 7px;
+    }
+
+}
+
+@media screen and (max-width: 430px) {
+    #header #moon {
+        left: 30%;
+        bottom: 5px;
+    }
+
+}
+
+
+/* Wolf */
+
+@media screen and (max-width: 940px) {
+    #wolf .wolf-des {
+        font-size: 15px;
+        font-weight: 600;
+
+    }
+}
+
+@media screen and (max-width: 800px) {
+    #wolf .wolf-des {
+        line-height: 30px;
+        right: 6%;
+
+    }
+
+    #wolf .wolf-title {
+        font-size: 40px;
+        font-weight: 700;
+    }
+
+}
+
+@media screen and (max-width: 730px) {
+    #wolf .wolf-des {
+        font-size: 13px;
+        font-weight: 600;
+
+    }
+
+}
+
+@media screen and (max-width: 640px) {
+    #wolf .wolf-des {
+        font-size: 12px;
+        font-weight: 600;
+        right: 4%;
+    }
+
+    #wolf .wolf-title {
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+}
+
+@media screen and (max-width: 590px) {
+    #wolf .wolf-des {
+        line-height: 23px;
+        font-weight: 600;
+        right: 6%;
+        top: 46%;
+        width: 40%;
+    }
+
+    #wolf .wolf-title {
+        font-size: 30px;
+        font-weight: 700;
+        padding-top: 3%;
+    }
+
+}
+
+@media screen and (max-width: 545px) {
+    #wolf .wolf-des {
+        font-size: 11px;
+        line-height: 23px;
+        font-weight: 600;
+        right: 3%;
+        top: 48%;
+        width: 40%;
+    }
+
+}
+
+@media screen and (max-width: 500px) {
+    #wolf .wolf-des {
+        font-size: 10px;
+        line-height: 22px;
+        font-weight: 600;
+        right: 2%;
+        top: 48%;
+        width: 40%;
+    }
+
+
+}
+
+@media screen and (max-width: 485px) {
+    #wolf .wolf-des {
+        font-size: 10px;
+        line-height: 22px;
+        font-weight: 600;
+        right: 2%;
+        top: 48%;
+        width: 35%;
+    }
+
+    #wolf .wolf-title {
+        font-size: 23px;
+        font-weight: 700;
+        padding-top: 3%;
+    }
+
+
+}
+
+@media screen and (max-width: 500px) {
+    #wolf .wolf-des {
+        position: absolute;
+        font-size: 14px;
+        line-height: 24px;
+        font-weight: 600;
+        right: 15%;
+        top: 40%;
+        width: 60%;
+    }
+
+}
+
+@media screen and (max-width: 380px) {
+    #wolf .wolf-des {
+        position: absolute;
+        font-size: 14px;
+        line-height: 24px;
+        font-weight: 600;
+        right: 15%;
+        top: 30%;
+        width: 60%;
+    }
+
+}
+
+/* Monkey */
+
+@media screen and (max-width: 900px) {
+    #monkey .monkey-title {
+        position: relative;
+        right: -10%;
+
+    }
+
+}
+
+
+@media screen and (max-width: 850px) {
+    #monkey .monkey-des {
+        width: 75%;
+        line-height: 30px;
+        font-size: 15px;
+        font-weight: 600;
+        color: #fff;
+        text-align: center;
+        margin-top: 20%;
+        position: relative;
+        right: -3%;
+    }
+
+}
+
+@media screen and (max-width: 710px) {
+    #monkey .monkey-title {
+        font-size: xx-large;
+    }
+
+    #monkey .monkey-des {
+        font-size: small;
+    }
+
+
+}
+
+@media screen and (max-width: 565px) {
+    #monkey .monkey-des {
+        font-size: small;
+        margin-top: 40%;
+    }
+
+}
+
+@media screen and (max-width: 420px) {
+    #monkey .monkey-des {
+        font-size: small;
+        margin-top: 60%;
+    }
+
+}
+
+
+/* Footer */
+
+@media screen and (max-width: 620px) {
+    footer .footer-des {
+        line-height: 30px;
+        font-size: 13px;
+        font-weight: 600;
+        margin-top: 3%;
+        width: 80%;
+        margin-bottom: 2%;
+    }
+}
+
+@media screen and (max-width: 520px) {
+    footer .footer-des {
+        line-height: 30px;
+        font-size: 12px;
+        font-weight: 600;
+        margin-top: 3%;
+        width: 95%;
+        margin-bottom: 2%;
+    }
+}
+
+
+@media screen and (max-height: 460px) {
+    #monkey {
+        width: 100%;
+        height: 190vh;
+    }
+
+
+    #wolf {
+        width: 100%;
+        height: 190vh;
+    }
+}

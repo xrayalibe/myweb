@@ -1,0 +1,264 @@
+@import url('../css/stylereset.css');
+
+
+@font-face {
+    font-family: "vazir";
+    src: url("../fonts/vazir-font-v16.1.0/Vazir.woff") format("woff"),
+        url("../fonts/vazir-font-v16.1.0/Vazir.woff2") format("woff2"),
+        url("../fonts/vazir-font-v16.1.0/Vazir.eot") format("eot"),
+        url("../fonts/vazir-font-v16.1.0/Vazir.ttf") format("ttf"),
+
+    ;
+}
+
+body {
+    font-family: "vazir";
+    direction: rtl;
+}
+
+/* Header */
+#header {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+
+}
+
+#header nav {
+    width: 100%;
+    position: absolute;
+    top: 4%;
+    z-index: 20;
+}
+
+#header nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#header nav ul li {
+    margin: 0 2%;
+}
+
+#header nav ul li a {
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    font-size: 17px;
+    font-weight: 800;
+    transition: all .3s ease-in-out;
+}
+
+#header nav ul li a:hover {
+    color: aqua;
+}
+
+#sky {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right;
+}
+
+#for {
+    position: absolute;
+    bottom: -1px;
+    right: 0;
+    left: 0;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    z-index: 10;
+}
+
+#moon {
+    position: absolute;
+    width: 200px;
+    z-index: 5;
+    left: 43%;
+    bottom: 50px;
+
+}
+
+/* Wolf */
+
+#wolf {
+    width: 100%;
+    height: 110vh;
+    background-image: url("../images/wolf.svg");
+    background-size: cover;
+    background-position: left;
+    position: relative;
+}
+
+#wolf .wolf-title {
+    width: 70%;
+    color: #fff;
+    text-align: center;
+    margin: auto;
+    padding-top: 3%;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+#wolf .wolf-des {
+    position: absolute;
+    text-align: center;
+    width: 50%;
+    line-height: 30px;
+    right: 10%;
+    top: 45%;
+    font-size: 17px;
+    font-weight: 600;
+    color: #0D081E;
+    background-color: #bedcdcb9;
+    padding: 5px;
+    border-radius: 4px;
+
+}
+
+#wolf .wolf-title h2 {
+    padding-top: 4%;
+    line-height: 35px;
+
+}
+
+
+/* Monkey */
+
+#monkey {
+    width: 100%;
+    height: 110vh;
+    background-image: url("../images/monkey.svg");
+    background-size: cover;
+    background-position: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+
+#monkey .monkey-title {
+    width: 60%;
+    color: #0D081E;
+    text-align: center;
+    font-size: 45px;
+    font-weight: 800;
+    margin-top: 30px;
+    background-color: #bedcdcb9;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+#monkey .monkey-des {
+    width: 55%;
+    line-height: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #fff;
+    text-align: center;
+    margin-top: 20%;
+    position: relative;
+    right: 30px;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    height: fit-content;
+    background-image: url('../images/lionbg.svg');
+    background-size: cover;
+    background-position: top;
+}
+
+footer .over-lay {
+    width: 100%;
+    height: 100%;
+    background-color: #291734be;
+}
+
+
+footer .container {
+    width: 85%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    margin: auto;
+}
+
+footer .footer-title {
+    margin-bottom: 20px;
+}
+
+footer .footer-title h2 {
+    font-size: 30px;
+    font-weight: 700;
+    padding: 17px 0;
+}
+
+footer .footer-title p {
+    font-size: 15px;
+    line-height: 25px;
+}
+
+footer form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10px 0;
+}
+
+footer form input {
+    margin: 3% 0;
+    width: 300px;
+    height: 20px;
+    font-family: "vazir";
+    text-align: center;
+}
+
+footer form #submit {
+    width: 100px;
+    height: fit-content;
+    font-family: "vazir";
+    padding: 4px;
+    cursor: pointer;
+}
+
+
+footer .footer-des {
+    line-height: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 3%;
+    width: 65%;
+    margin-bottom: 2%;
+}
+
+
+footer .social {
+    width: fit-content;
+    margin-top: 2%;
+    height: fit-content;
+    margin: auto;
+}
+
+footer .social ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 30px;
+}
+
+footer .social ul li a {
+    color: #fff;
+    text-decoration: none;
+}
